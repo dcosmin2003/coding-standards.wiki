@@ -1,3 +1,4 @@
+0. [General rules](#0-general-rules)
 1. [Formatting](#1-formatting)
 2. [Comments](#2-comments)
 3. [OOCSS](#3-oocs)
@@ -5,6 +6,10 @@
 5. [Variables](#5-variables)
 6. [Mixins](#6-mixins)
 7. [Extend directive](#7-extend-directive)
+
+# 0. General rules
+## Please, don’t use "!important" unless you have no other option!
+## Please avoid using "position: absolute;" as much as you can.
 
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
