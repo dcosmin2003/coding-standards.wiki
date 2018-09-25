@@ -4,7 +4,12 @@
 
 # Formatting
 * Use soft tabs (2 spaces) for indentation
-* Prefer dashes over camelCasing in class names. (Good: **.component--top-hero** | Bad: .componentTopHero | Bad: .component_top_hero)
+* Prefer dashes over camelCasing in class names. 
+
+`Good: .component--top-hero-panel`
+`Bad:  .componentTopHeroPanel`
+`Bad:  .component_top_hero_panel`
+
 * Underscores and PascalCasing are okay if you are using BEM (see OOCSS and BEM below).
 * Do not use ID selectors
 * When using multiple selectors in a rule declaration, give each selector its own line.
