@@ -1,6 +1,7 @@
 1. [Formatting](#formatting)
 2. [Comments](#comments)
 3. [OOCSS](#oocs)
+4. [Ordering of property declarations](#ordering-of-property-declarations)
 
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
@@ -99,3 +100,39 @@ OOCSS, or “Object Oriented CSS”, is an approach for writing CSS that encoura
 * It helps in building scalable stylesheets
 
 [Nicole Sullivan's OOCSS wiki](https://github.com/stubbornella/oocss/wiki)
+
+# 4. Ordering of property declarations
+### List all standard property declarations, anything that isn't an @include or a nested selector.
+
+```css
+.btn-red {
+  background: red;
+  font-size: 20px;
+  // ...
+}
+```
+
+### Grouping @includes at the end makes it easier to read the entire selector.
+```css
+.btn-red {
+  background: red;
+  font-size: 20px;
+  @include transition(all .3s ease);
+  // ...
+}
+```
+
+### Nested selectors
+Nested selectors, _if necessary_, go last, and nothing goes after them. Add whitespace between your rule declarations and nested selectors, as well as between adjacent nested selectors. Apply the same guidelines as above to your nested selectors.
+```css
+.btn-red {
+  background: red;
+  font-size: 20px;
+  @include transition(all .3s ease);
+  // ...
+
+  .arrow{
+    padding-left: 10px;
+  }
+}
+```
