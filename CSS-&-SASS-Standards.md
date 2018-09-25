@@ -2,6 +2,9 @@
 2. [Comments](#2-comments)
 3. [OOCSS](#3-oocs)
 4. [Ordering of property declarations](#4-ordering-of-property-declarations)
+5. [Variables](#5-variables)
+6. [Mixins](#6-mixins)
+7. [Extend directive](#7-extend-directive)
 
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
@@ -134,3 +137,7 @@ Nested selectors, _if necessary_, go last, and nothing goes after them. Add whit
   }
 }
 ```
+
+# 5. Variables
+# 6. Mixins
+# 7. Extend directive
