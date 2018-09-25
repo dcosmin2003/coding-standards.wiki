@@ -12,10 +12,6 @@
 
 > Please, avoid using **"position: absolute;"** as much as you can.
 
-## Building responsively
-
-**Try it with Bootstrap first!**
-
 Avoid using position: absolute unless required, as this puts more pressure on you to ensure a consistent layout across screen sizes. It can also create issues when other elements are within the same container.
 If you must use position absolute, ensure it is **inside a position: relative container**, and that it behaves as expected when the screen is resized, and when extra content is added (multiple lines etc)
 
@@ -34,11 +30,6 @@ Ensure you test the following as you build:
 Avoid float: left/right & display: inline-block unless required
 Both of these things have their quirks, and float may interfere with Bootstrap classes. Use a `<span>` tag instead of a `<div>` for inline-block. Use Bootstrap Grid classes and text-align first before going for float
 
-
-## Components markup
-* use .component—home-hero.
-* try using <section> for each component.
-* try and keep a logic for headings, h1, h2, h3 in order, not starting with h4.
 
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
