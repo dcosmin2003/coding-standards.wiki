@@ -9,8 +9,11 @@
 
 # 0. General rules
 > DON'T use **"!important"** unless you have no other option!
+
 > Avoid using **"position: absolute;"** as much as you can.
+
 > Avoid arbitrary percentages
+
 > Avoid custom @media queries
 
 Avoid using position: absolute unless required, as this puts more pressure on you to ensure a consistent layout across screen sizes. It can also create issues when other elements are within the same container.
