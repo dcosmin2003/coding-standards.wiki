@@ -118,7 +118,6 @@ OOCSS, or “Object Oriented CSS”, is an approach for writing CSS that encoura
   background: red;
   font-size: 20px;
   @include transition(all .3s ease);
-  // ...
 }
 ```
 
@@ -129,7 +128,6 @@ Nested selectors, _if necessary_, go last, and nothing goes after them. Add whit
   background: red;
   font-size: 20px;
   @include transition(all .3s ease);
-  // ...
 
   .arrow{
     padding-left: 10px;
