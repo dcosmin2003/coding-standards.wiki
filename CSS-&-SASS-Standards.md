@@ -56,10 +56,10 @@ When using multiple selectors in a rule declaration, give each selector its own 
 ```
 <br /><br />
 ### Spacing issues
-*Put a space before the opening brace { in rule declarations
-*In properties, put a space after, but not before, the : character.
-*Put closing braces } of rule declarations on a new line
-*Put blank lines between rule declarations
+* Put a space before the opening brace { in rule declarations
+* In properties, put a space after, but not before, the : character.
+* Put closing braces } of rule declarations on a new line
+* Put blank lines between rule declarations
 
 **Bad**
 ```css
@@ -78,7 +78,7 @@ When using multiple selectors in a rule declaration, give each selector its own 
   color: white;
 }
 
-.good-spacing-2{
+.good-spacing-2 {
   font-size :18px;
 }
 ```
