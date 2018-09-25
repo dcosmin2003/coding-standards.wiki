@@ -6,14 +6,25 @@
 * Use soft tabs (2 spaces) for indentation
 * Prefer dashes over camelCasing in class names. 
 
+**Bad**
 ```css
-Good: .component--top-hero-panel
-Bad:  .componentTopHeroPanel
-Bad:  .component_top_hero_panel
+.componentTopHeroPanel {
+  //
+}
+.component_top_hero_panel {
+  //
+}
 ```
 
-* Underscores and PascalCasing are okay if you are using BEM (see OOCSS and BEM below).
-* Do not use ID selectors
+**Good**
+```css
+.component--top-hero-panel {
+  //
+}
+```
+
+* Do not use ID selectors. While it is possible to select elements by ID in CSS, it should generally be considered an anti-pattern. ID selectors introduce an unnecessarily high level of specificity to your rule declarations, and they are not reusable. For more details, please read [CSS Wizardry's article](http://csswizardry.com/2014/07/hacks-for-dealing-with-specificity/)
+
 * When using multiple selectors in a rule declaration, give each selector its own line.
 * Put a space before the opening brace { in rule declarations
 * In properties, put a space after, but not before, the : character.
