@@ -8,8 +8,9 @@
 7. [Extend directive](#7-extend-directive)
 
 # 0. General rules
-> Please, don’t use "!important" unless you have no other option!
-> Please avoid using "position: absolute;" as much as you can.
+> Please, don’t use **"!important"** unless you have no other option!**
+
+> Please avoid using **"position: absolute;"** as much as you can.
 
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
