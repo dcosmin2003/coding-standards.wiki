@@ -1,7 +1,7 @@
-1. [Formatting](#formatting)
-2. [Comments](#comments)
-3. [OOCSS](#oocs)
-4. [Ordering of property declarations](#ordering-of-property-declarations)
+1. [Formatting](#1-formatting)
+2. [Comments](#2-comments)
+3. [OOCSS](#3-oocs)
+4. [Ordering of property declarations](#4-ordering-of-property-declarations)
 
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
