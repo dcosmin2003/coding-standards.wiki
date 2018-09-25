@@ -93,4 +93,9 @@ When using multiple selectors in a rule declaration, give each selector its own 
 # 3. OOCS
 OOCSS, or “Object Oriented CSS”, is an approach for writing CSS that encourages you to think about your stylesheets as a collection of “objects”: reusable, repeatable snippets that can be used independently throughout a website.
 
+* It helps create clear, strict relationships between CSS and HTML
+* It helps us create reusable, composable components
+* It allows for less nesting and lower specificity
+* It helps in building scalable stylesheets
+
 [Nicole Sullivan's OOCSS wiki](https://github.com/stubbornella/oocss/wiki)
