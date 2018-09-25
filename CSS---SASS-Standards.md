@@ -7,7 +7,7 @@
 * Prefer dashes over camelCasing in class names. 
 
 ```css
-Good: .component--top-hero-panel
+**Good**: .component--top-hero-panel
 Bad:  .componentTopHeroPanel
 Bad:  .component_top_hero_panel
 ```
