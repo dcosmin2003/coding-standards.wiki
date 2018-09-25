@@ -3,9 +3,9 @@
 3. [OOCSS and BEM](#oocs-bem)
 
 # Formatting
-## Use soft tabs (2 spaces) for indentation
+### Use soft tabs (2 spaces) for indentation
 
-## Prefer dashes over camelCasing in class names. 
+### Prefer dashes over camelCasing in class names. 
 **Bad**
 ```css
 .componentTopHeroPanel {
