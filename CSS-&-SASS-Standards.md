@@ -12,6 +12,34 @@
 
 > Please avoid using **"position: absolute;"** as much as you can.
 
+## Building responsively
+
+**Try it with Bootstrap first!**
+
+Avoid using position: absolute unless required, as this puts more pressure on you to ensure a consistent layout across screen sizes. It can also create issues when other elements are within the same container.
+If you must use position absolute, ensure it is **inside a position: relative container**, and that it behaves as expected when the screen is resized, and when extra content is added (multiple lines etc)
+
+**Avoid arbitrary percentages** - prefer Bootstrap Grid classes
+* Inconsistent percentages can lead to content moving out of alignment as the screen width is lowered. 
+* It is also hard for other developers to read/fix, when compared to margin-left, padding, etc.
+
+Use px for padding instead of % - this will ensure we stick to the guidelines of the design and can ensure padding etc throughout the different screen sizes.
+If we are all using Bootstrap classes, the entire site will "feel" the same. Percentages increase the risk that each component has a unique breakpoint and look and feel throughout screen widths
+It is easier to adjust Bootstrap classes or padding during Design review, than to adjust a % by 0.002
+
+Ensure you test the following as you build:
+* Change the width of your browser: Your CSS should look great across all screen sizes from 1600px down to 320px
+* Add extra text: Your layout should not break with double the amount of content in it.
+	
+Avoid float: left/right & display: inline-block unless required
+Both of these things have their quirks, and float may interfere with Bootstrap classes. Use a `<span>` tag instead of a `<div>` for inline-block. Use Bootstrap Grid classes and text-align first before going for float
+
+
+## Components markup
+* use .component—home-hero.
+* try using <section> for each component.
+* try and keep a logic for headings, h1, h2, h3 in order, not starting with h4.
+
 # 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
 ### Prefer dashes over camelCasing in class names.
