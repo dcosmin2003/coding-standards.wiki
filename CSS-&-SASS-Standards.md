@@ -1,6 +1,6 @@
 1. [Formatting](#formatting)
 2. [Comments](#comments)
-3. [OOCSS and BEM](#oocs-bem)
+3. [OOCSS](#oocs)
 
 # Formatting
 ### Use soft tabs (2 spaces) for indentation
@@ -82,3 +82,12 @@ When using multiple selectors in a rule declaration, give each selector its own 
   font-size :18px;
 }
 ```
+
+# Comments
+* Prefer line comments (// in Sass-land) to block comments.
+* Prefer comments on their own line. Avoid end-of-line comments.
+* Write detailed comments for code that isn't self-documenting:
+* * Uses of z-index
+* * Compatibility or browser-specific hacks
+
+# OOCS
