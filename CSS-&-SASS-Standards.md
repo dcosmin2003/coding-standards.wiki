@@ -23,13 +23,13 @@ If you must use position absolute, ensure it is **inside a position: relative 
 * Inconsistent percentages can lead to content moving out of alignment as the screen width is lowered. 
 * It is also hard for other developers to read/fix, when compared to margin-left, padding, etc.
 
-Use px for padding instead of % - this will ensure we stick to the guidelines of the design and can ensure padding etc throughout the different screen sizes.
+Use **px** for padding **instead of %** - this will ensure we stick to the guidelines of the design and can ensure padding etc throughout the different screen sizes.
 If we are all using Bootstrap classes, the entire site will "feel" the same. Percentages increase the risk that each component has a unique breakpoint and look and feel throughout screen widths
 It is easier to adjust Bootstrap classes or padding during Design review, than to adjust a % by 0.002
 
 Ensure you test the following as you build:
 * Change the width of your browser: Your CSS should look great across all screen sizes from 1600px down to 320px
-* Add extra text: Your layout should not break with double the amount of content in it.
+* Add extra text: Your layout should not break with double the amount of content in it (Please see the [Multi language extension](https://github.com/dcosmin2003/coding-standards/wiki/Multilanguage-extension))
 	
 Avoid float: left/right & display: inline-block unless required
 Both of these things have their quirks, and float may interfere with Bootstrap classes. Use a `<span>` tag instead of a `<div>` for inline-block. Use Bootstrap Grid classes and text-align first before going for float
