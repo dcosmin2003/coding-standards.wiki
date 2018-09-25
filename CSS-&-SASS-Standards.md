@@ -146,12 +146,21 @@ Variables should be defined in a separate file, named _variables.scss. Then usin
 # 6. Mixins
 Mixins should be used to DRY up your code, add clarity, or abstract complexity--in much the same way as well-named functions. Mixins that accept no arguments can be useful for this, but note that if you are not compressing your payload (e.g. gzip), this may contribute to unnecessary code duplication in the resulting styles.
 
+**_mixins.scss**
 ```css
 @mixin transition($transition) {
   -webkit-transition: $transition;
   -moz-transition: $transition;
   -o-transition: $transition;
   transition: $transition;
+}
+```
+
+**_styles.scss**
+```css
+.button{
+  font-weight: bold;
+  @include transition(background 0.3s ease);
 }
 ```
 
