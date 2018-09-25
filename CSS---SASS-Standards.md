@@ -6,9 +6,9 @@
 * Use soft tabs (2 spaces) for indentation
 * Prefer dashes over camelCasing in class names. 
 
-`Good: .component--top-hero-panel`
-`Bad:  .componentTopHeroPanel`
-`Bad:  .component_top_hero_panel`
+`    Good: .component--top-hero-panel<br />`
+    `Bad:  .componentTopHeroPanel<br />`
+    `Bad:  .component_top_hero_panel<br />`
 
 * Underscores and PascalCasing are okay if you are using BEM (see OOCSS and BEM below).
 * Do not use ID selectors
