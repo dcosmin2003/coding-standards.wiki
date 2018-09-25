@@ -6,7 +6,7 @@
 * Use soft tabs (2 spaces) for indentation
 * Prefer dashes over camelCasing in class names. 
 
-```ruby
+```css
 Good: .component--top-hero-panel
 Bad:  .componentTopHeroPanel
 Bad:  .component_top_hero_panel
