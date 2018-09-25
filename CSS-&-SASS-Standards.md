@@ -2,7 +2,7 @@
 2. [Comments](#comments)
 3. [OOCSS](#oocs)
 
-# Formatting
+# 1. Formatting
 ### Use soft tabs (2 spaces) for indentation
 ### Prefer dashes over camelCasing in class names.
 
@@ -83,11 +83,11 @@ When using multiple selectors in a rule declaration, give each selector its own 
 }
 ```
 
-# Comments
+# 2. Comments
 * Prefer line comments (// in Sass-land) to block comments.
 * Prefer comments on their own line. Avoid end-of-line comments.
 * Write detailed comments for code that isn't self-documenting:
-* * Uses of z-index
-* * Compatibility or browser-specific hacks
+  * Uses of z-index
+  * Compatibility or browser-specific hacks
 
-# OOCS
+# 3. OOCS
