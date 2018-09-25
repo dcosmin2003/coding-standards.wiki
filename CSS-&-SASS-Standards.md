@@ -138,6 +138,25 @@ Nested selectors, _if necessary_, go last, and nothing goes after them. Add whit
 }
 ```
 
+**Do not nest selectors more than three levels deep!**
+```css
+.component--single-promo-panel {
+  .container {
+    .heading {
+      // STOP!
+    }
+  }
+}
+```
+
+When selectors become this long, you're likely writing CSS that is:
+
+* Strongly coupled to the HTML (fragile)
+* Overly specific (powerful)
+* Not reusable
+
+
+
 # 5. Variables
 Prefer dash-cased variable names (e.g. $my-variable) over camelCased or snake_cased variable names. It is acceptable to prefix variable names that are intended to be used only within the same file with an underscore (e.g. $_my-variable).
 
