@@ -12,7 +12,7 @@
 
 > Avoid using **"position: absolute;"** as much as you can.
 
-> Avoid arbitrary percentages
+> Avoid arbitrary percentages and magic numbers
 
 > Avoid custom @media queries
 
