@@ -112,7 +112,7 @@ When using multiple selectors in a rule declaration, give each selector its own 
 }
 
 .good-spacing-2 {
-  font-size :18px;
+  font-size: 18px;
 }
 ```
 
